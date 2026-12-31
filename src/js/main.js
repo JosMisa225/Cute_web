@@ -11,7 +11,7 @@ import '../css/responsive.css';
 import { unlock, resume, WrongPassphrase, NotReady } from './vault.js';
 import { renderLetter } from './letter.js';
 import { renderGallery } from './gallery.js';
-import { startNavigation } from './navigation.js';
+import { watchNight } from './navigation.js';
 import { fillSky } from './sky.js';
 import { startThread } from './thread.js';
 import { createMusic } from './music.js';
@@ -32,10 +32,9 @@ function reveal({ letter, photos, music }) {
   renderGallery($('album'), $('visor'), photos);
   $('recuerdos').hidden = photos.length === 0;
   $('historia').hidden = false;
-  if (!photos.length) document.querySelector('.marks a[href="#recuerdos"]').remove();
   fillSky($('cielo'), [...document.querySelectorAll('.ending__text h2, .ending__phrase, .ending__date')]);
   observeReveals($('historia'));
-  startNavigation($('marcas'));
+  watchNight($('por-escribir'));
   song.setTrack(music);
 }
 

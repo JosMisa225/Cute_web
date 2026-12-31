@@ -186,12 +186,8 @@ main { position: relative; overflow-x: clip; background: var(--grain) var(--ivor
 .ending__line { position: relative; height: 1px; margin-top: 4.5rem; background: rgb(182 154 104 / 0.28); }
 .ending__line .anchor { left: 58%; top: 0; }
 
-/* Navegación y música */
-.marks { position: fixed; z-index: 10; right: env(safe-area-inset-right); top: 50%; translate: 0 -50%; color: var(--wine); }
-.marks a { display: grid; align-items: center; justify-items: end; width: 1.75rem; height: 2.75rem; color: inherit; }
-.marks a::before { content: ''; width: 9px; height: 1px; margin-right: 6px; background: currentColor; opacity: 0.55; }
-.marks a[aria-current]::before { width: 17px; height: 2px; opacity: 1; }
-.is-night .marks, .is-night .music { color: var(--cream); }
+/* Música */
+.is-night .music { color: var(--cream); }
 .music {
   position: fixed; z-index: 10; right: max(0.75rem, env(safe-area-inset-right)); bottom: max(0.75rem, env(safe-area-inset-bottom));
   width: 2.875rem; height: 2.875rem; padding: 0.7rem; border: 1px solid var(--gold); border-radius: 50%; background: var(--ivory); color: var(--wine);

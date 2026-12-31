@@ -49,7 +49,6 @@
   .ending__text { padding-inline: 4.5rem; }
   .ending h2 { font-size: 1.875rem; }
 
-  .marks { right: 0.75rem; }
   .viewer figure { padding: 4rem 5rem 3rem; }
   .viewer__prev, .viewer__next { bottom: calc(50% - 1.5rem); }
 }

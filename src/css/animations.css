@@ -4,7 +4,6 @@
 .button:hover:not(:disabled) { background: #7a3b4d; }
 .music { transition: opacity 0.3s ease, visibility 0.3s; }
 .music.is-away:not(:focus-visible) { opacity: 0; visibility: hidden; }
-.marks a::before { transition: width 0.3s ease; }
 
 @media (prefers-reduced-motion: no-preference) {
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
