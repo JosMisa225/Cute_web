@@ -1,0 +1,53 @@
+.photo img { opacity: 0; transition: opacity 0.7s ease; }
+.photo img.is-loaded { opacity: 1; }
+.button { transition: background-color 0.2s ease; }
+.button:hover:not(:disabled) { background: #7a3b4d; }
+.music { transition: opacity 0.3s ease, visibility 0.3s; }
+.music.is-away:not(:focus-visible) { opacity: 0; visibility: hidden; }
+.marks a::before { transition: width 0.3s ease; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.9s ease, transform 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+  /* Cada foto llega desde su lado y se asienta en la página */
+  .photo.reveal { transform: translate(-2.5rem, 2rem); rotate: calc(var(--tilt) * 2.4); transition: opacity 0.8s ease, transform 1.1s cubic-bezier(0.2, 0.8, 0.25, 1), rotate 1.1s cubic-bezier(0.2, 0.8, 0.25, 1); }
+  .spread--right .photo.reveal { transform: translate(2.5rem, 2rem); }
+  .photo.reveal.is-visible { transform: none; rotate: var(--tilt); }
+
+  /* Las flores brotan una vez y luego se mecen muy despacio */
+  .sprig__stem { stroke-dasharray: 1; stroke-dashoffset: 1; opacity: 0; transition: stroke-dashoffset 1.6s ease-out var(--delay, 0s), opacity 0.1s linear var(--delay, 0s); }
+  .grow { transform: scale(0); transition: transform 0.9s cubic-bezier(0.2, 0.9, 0.3, 1.15) var(--delay, 0s); }
+  .is-visible .sprig__stem { stroke-dashoffset: 0; opacity: 1; }
+  .is-visible .grow { transform: none; }
+  .sprig.is-visible { transform-origin: 50% 100%; animation: sway 6s ease-in-out 2.5s infinite alternate; }
+
+  .photo figcaption path { stroke-dasharray: 1; stroke-dashoffset: 1; transition: stroke-dashoffset 0.9s ease-out 0.9s; }
+  .photo.is-visible figcaption path { stroke-dashoffset: 0; }
+  .star--twinkle::before { animation: twinkle 5s ease-in-out var(--delay) infinite alternate; }
+
+  .thread path { transition: stroke-dashoffset 0.5s ease-out; }
+
+  .seal svg { transition: translate 0.5s ease-out, rotate 0.5s ease-out, opacity 0.5s ease-out 0.1s; }
+  .envelope__flap { transition: transform 0.7s ease-in-out 0.3s, z-index 0s 0.65s; }
+  .envelope__sheet { transition: translate 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) 0.8s; }
+
+  @media (hover: hover) {
+    .photo.reveal.is-visible:hover { rotate: 0deg; }
+  }
+}
+
+.is-open .seal svg { opacity: 0; }
+.is-open .seal svg:first-child { translate: -28% 12%; rotate: -14deg; }
+.is-open .seal svg:last-child { translate: 28% 16%; rotate: 12deg; }
+.is-open .envelope__flap { transform: rotateX(180deg); z-index: 0; }
+.is-open .envelope__sheet { translate: 0 -46%; z-index: 1; }
+
+@keyframes sway {
+  from { transform: rotate(0); }
+  to { transform: rotate(3deg); }
+}
+
+@keyframes twinkle {
+  from { opacity: var(--glow); }
+  to { opacity: 0.12; }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+
+# Contenido privado: nunca debe subirse sin cifrar
+*.docx
+~$*
+Contenido/
+clave.txt
+carta.txt
+descripciones.txt
+.claude/

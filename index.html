@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Un año nuevo, una nueva historia</title>
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="theme-color" content="#f5f0e8" />
+    <link rel="icon" href="./icons/sello.svg" type="image/svg+xml" />
+    <script type="module" src="/src/js/main.js"></script>
+  </head>
+  <body>
+    <svg class="symbols" aria-hidden="true" width="0" height="0">
+      <symbol id="leaf" viewBox="0 0 40 20" overflow="visible">
+        <path d="M0 10C8-1 25-3 40 8 27 19 9 20 0 10Z" />
+        <path d="M0 10c12-3 22-3 32-2" />
+      </symbol>
+      <symbol id="branch" viewBox="0 0 120 220" overflow="visible">
+        <path class="stem" d="M58 220C62 170 52 120 66 74 71 52 82 30 90 10" />
+        <use href="#leaf" width="40" height="20" transform="translate(59 176) rotate(-34) translate(0 -10)" />
+        <use href="#leaf" width="40" height="20" transform="translate(58 152) rotate(-146) translate(0 -10)" />
+        <use href="#leaf" width="38" height="19" transform="translate(59 124) rotate(-30) translate(0 -9.5)" />
+        <use href="#leaf" width="38" height="19" transform="translate(61 100) rotate(-150) translate(0 -9.5)" />
+        <use href="#leaf" width="34" height="17" transform="translate(66 74) rotate(-24) translate(0 -8.5)" />
+        <use href="#leaf" width="32" height="16" transform="translate(71 56) rotate(-142) translate(0 -8)" />
+        <use href="#leaf" width="26" height="13" transform="translate(79 36) rotate(-18) translate(0 -6.5)" />
+        <use href="#leaf" width="24" height="12" transform="translate(90 10) rotate(-68) translate(0 -6)" />
+        <path class="stem" d="M61 112C48 98 40 92 34 74M69 64C84 58 94 54 104 42" />
+        <circle cx="33" cy="70" r="4" /><circle cx="107" cy="39" r="3.6" />
+      </symbol>
+    </svg>
+
+    <main id="libro">
+      <svg class="thread" aria-hidden="true"><path /></svg>
+
+      <section class="cover" id="prologo" aria-labelledby="titulo">
+        <h1 class="cover__title" id="titulo">
+          <span>Un año nuevo,</span> <span>una nueva</span> <span>historia</span>
+        </h1>
+
+        <div class="cover__art" aria-hidden="true">
+          <svg class="cover__branch"><use href="#branch" /></svg>
+          <div class="envelope">
+            <svg class="envelope__back" viewBox="0 0 300 200"><path d="M1 1h298v198H1z" /></svg>
+            <div class="envelope__sheet"><i></i><i></i><i></i></div>
+            <svg class="envelope__front" viewBox="0 0 300 200">
+              <path d="M1 1 118 104 1 199Z" /><path d="M299 1 182 104 299 199Z" />
+              <path d="M1 199 132 92q18-13 36 0l131 107Z" />
+            </svg>
+            <svg class="envelope__flap" viewBox="0 0 300 200"><path d="M1 1h298L168 116q-18 14-36 0Z" /></svg>
+            <div class="seal">
+              <svg viewBox="0 0 64 64"><use href="#wax" /></svg>
+              <svg viewBox="0 0 64 64"><use href="#wax" /></svg>
+            </div>
+          </div>
+          <span class="anchor" data-thread="curve"></span>
+        </div>
+
+        <div class="cover__text">
+          <span class="anchor cover__gutter" data-thread="curve"></span>
+          <p class="cover__phrase">Hay historias que merecen guardarse en papel. Esta es la nuestra.</p>
+          <button class="button" type="button" id="descubrir">¿Nuestra primera cita?</button>
+          <form class="key" id="llave" hidden>
+            <label for="clave">Escribe la fecha de ese día</label>
+            <div class="key__row">
+              <input id="clave" name="clave" type="text" placeholder="día / mes / año" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="aviso" />
+              <button class="button" type="submit">Abrir</button>
+            </div>
+          </form>
+          <p class="cover__notice" id="aviso" role="status"></p>
+        </div>
+      </section>
+
+      <div id="historia" hidden>
+        <section class="letter" id="carta" aria-labelledby="carta-titulo">
+          <header class="heading layer">
+            <span class="heading__number" aria-hidden="true">2</span>
+            <h2 id="carta-titulo" tabindex="-1">Lo que llevo en el corazón</h2>
+          </header>
+          <div class="letter__desk">
+            <span class="anchor letter__top" data-thread="curve"></span>
+            <div class="letter__pages layer" id="hoja"></div>
+            <span class="anchor letter__bottom" data-thread="curve"></span>
+          </div>
+        </section>
+
+        <section class="album" id="recuerdos" aria-labelledby="recuerdos-titulo">
+          <header class="heading heading--left layer">
+            <span class="heading__number" aria-hidden="true">3</span>
+            <h2 id="recuerdos-titulo" tabindex="-1">Nuestros recuerdos</h2>
+            <span class="anchor heading__anchor" data-thread="curve"></span>
+          </header>
+          <div class="album__pages" id="album"></div>
+        </section>
+
+        <section class="ending" id="por-escribir" aria-labelledby="final-titulo">
+          <div class="ending__field" id="cielo" aria-hidden="true"></div>
+          <div class="ending__sky" aria-hidden="true">
+            <span class="anchor star" data-thread="curve" style="--x: 24%; --y: 6%"></span>
+            <span class="anchor star star--big" data-thread="line" style="--x: 62%; --y: 24%"></span>
+            <span class="anchor star" data-thread="line" style="--x: 82%; --y: 47%"></span>
+            <span class="anchor star" data-thread="line" style="--x: 47%; --y: 62%"></span>
+            <span class="anchor star star--big" data-thread="line" style="--x: 18%; --y: 88%"></span>
+          </div>
+          <div class="ending__text layer">
+            <span class="anchor ending__gutter" data-thread="curve"></span>
+            <h2 id="final-titulo" tabindex="-1">Lo que todavía nos queda por escribir</h2>
+            <p class="ending__phrase reveal">Y aquí, donde termina la página, empieza lo demás.</p>
+            <time class="ending__date" datetime="2027-01-01">1 de enero de 2027</time>
+            <div class="ending__line" aria-hidden="true">
+              <span class="anchor" data-thread="finish"></span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <nav class="marks" id="marcas" aria-label="Secciones" hidden>
+      <a href="#prologo" aria-label="El prólogo"></a>
+      <a href="#carta" aria-label="Lo que llevo en el corazón"></a>
+      <a href="#recuerdos" aria-label="Nuestros recuerdos"></a>
+      <a href="#por-escribir" aria-label="Lo que todavía nos queda por escribir"></a>
+    </nav>
+
+    <button class="music" id="musica" type="button" aria-label="Reproducir música" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <g class="music__play"><path d="M9 18V6l10-2v12" /><circle cx="6.5" cy="18" r="2.5" /><circle cx="16.5" cy="16" r="2.5" /></g>
+        <path class="music__pause" d="M9 6v12M15 6v12" />
+      </svg>
+    </button>
+
+    <dialog class="viewer" id="visor" aria-label="Fotografía ampliada">
+      <figure><img alt="" /><figcaption></figcaption></figure>
+      <button class="viewer__close" type="button" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></svg></button>
+      <button class="viewer__prev" type="button" aria-label="Fotografía anterior"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7" /></svg></button>
+      <button class="viewer__next" type="button" aria-label="Fotografía siguiente"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7" /></svg></button>
+    </dialog>
+
+    <svg class="symbols" aria-hidden="true" width="0" height="0">
+      <symbol id="wax" viewBox="0 0 64 64">
+        <path fill="#642d3d" d="M33 3c9-1 13 4 19 9s9 11 9 20-3 15-9 21-12 9-21 8-15-2-21-9S3 39 3 31s4-14 10-19S24 4 33 3Z" />
+        <circle cx="32" cy="32" r="21.5" fill="#5a2635" stroke="#7d4152" />
+        <path fill="none" stroke="#d9bfae" stroke-width="1.5" stroke-linecap="round" d="M32 47V20m0 22c-7 0-10-4-11-9 7 0 11 3 11 9Zm0 0c7 0 10-4 11-9-7 0-11 3-11 9Zm0-12c-5 0-8-3-8-7 5 0 8 3 8 7Zm0 0c5 0 8-3 8-7-5 0-8 3-8 7Z" />
+      </symbol>
+    </svg>
+    <noscript>Para abrir este regalo hace falta activar JavaScript.</noscript>
+  </body>
+</html>

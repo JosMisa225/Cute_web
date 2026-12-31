@@ -1,0 +1,55 @@
+@media (max-height: 640px) and (max-width: 47.99rem) {
+  .cover__art { width: min(54vw, 12rem); }
+}
+
+@media (min-width: 48rem) {
+  :root { --margin: 4rem; --gutter: 2rem; }
+
+  .cover {
+    grid-template: 'title art' auto 'text art' auto / 1.15fr 1fr;
+    align-content: center;
+    column-gap: 4vw;
+    row-gap: 3rem;
+    padding-inline: max(var(--margin), calc((100vw - 76rem) / 2));
+  }
+  .cover__title { grid-area: title; font-size: clamp(3.75rem, 7.4vw, 6.75rem); }
+  .cover__title span:nth-child(3) { text-align: left; padding-left: 0.55em; }
+  .cover__art { grid-area: art; width: min(100%, 26rem); }
+  .cover__art .anchor { left: 50%; top: 100%; }
+  .cover__text { grid-area: text; }
+  .cover__gutter { display: none; }
+  .cover__phrase { font-size: 1.375rem; }
+
+  .letter { padding: 8rem 0 7rem; }
+  .letter__desk { padding: 0; }
+  .letter__top, .letter__bottom { left: calc(100% + 2rem); }
+  .sheet { padding: 5.5rem 5.75rem 6rem; font-size: 1.4375rem; }
+  .sheet .sheet__title { font-size: 2.25rem; }
+  .sheet .sheet__farewell { font-size: 2rem; }
+
+  .album { padding: 7rem 0 9rem; }
+  .album .heading, .album__pages { max-width: 72rem; margin-inline: auto; }
+  .album .heading__anchor { left: 78%; }
+  .album__pages { gap: 4.5rem; max-width: 62rem; margin-top: 6rem; padding: 0; }
+  .spread { --size: 42%; padding: 0 var(--margin); }
+  .spread.is-wide { --size: 54%; }
+  .spread .anchor { left: 29%; }
+  .spread--right .anchor { left: 71%; }
+  .letter__pages { gap: 3rem; }
+  .sprig { width: 15rem; }
+  .spread--left .sprig { right: 25%; bottom: 8%; rotate: 14deg; }
+  .spread--right .sprig { left: 25%; bottom: 8%; rotate: -14deg; }
+  .spread .sprig--posy { width: 12rem; bottom: -3.25rem; }
+  .spread--left .sprig--posy { right: 38%; }
+  .photo figcaption { font-size: 2.125rem; padding-top: 0.75rem; }
+  .photo { padding: 1rem 1rem 3.25rem; }
+  .photo:has(figcaption) { padding-bottom: 1.1rem; }
+
+  .ending__sky { height: 27rem; }
+  .ending__text { padding-inline: 4.5rem; }
+  .ending h2 { font-size: 1.875rem; }
+
+  .marks { right: 0.75rem; }
+  .viewer figure { padding: 4rem 5rem 3rem; }
+  .viewer__prev, .viewer__next { bottom: calc(50% - 1.5rem); }
+}

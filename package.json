@@ -1,0 +1,24 @@
+{
+  "name": "un-ano-nuevo-una-nueva-historia",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "cifrar": "node scripts/cifrar.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "fflate": "^0.8.4",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.6"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^6.0.2",
+    "@fontsource/cormorant-garamond": "^6.0.2",
+    "@fontsource/lato": "^6.0.2",
+    "@fontsource/pinyon-script": "^6.0.2",
+    "@fontsource/playfair-display": "^6.0.2"
+  }
+}
